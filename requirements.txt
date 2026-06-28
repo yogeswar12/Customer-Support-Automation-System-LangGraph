@@ -1,0 +1,9 @@
+# Add project dependencies here
+langgraph
+langchain
+langchain-community
+langchain-ollama
+faiss-cpu
+pydantic
+rich
+typing_extensions

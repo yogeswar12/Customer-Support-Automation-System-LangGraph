@@ -1,0 +1,12 @@
+ABC Technologies Pricing Guide
+
+Starter Plan:
+$29/month
+
+Professional Plan:
+$79/month
+
+Enterprise Plan:
+$199/month
+
+All plans include cloud access and technical support.

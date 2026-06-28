@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# SQLite database
+memory.db
+
+# Assignment files
+*.zip
+*.pdf
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
